@@ -54,7 +54,7 @@ export default function Home() {
         <div className="hero-shade" />
         <div className="hero-content wrap">
           <p className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
-          <h1>Find your place<br/><em in="true">in North Texas.</em></h1>
+          <h1>Find your place<br/><em>in North Texas.</em></h1>
           <p className="hero-copy">Thoughtful guidance for buying and selling across Dallas–Fort Worth. A clearer path to a place you'll love.</p>
           <a className="button light" href="#contact">Start a conversation <span>↗</span></a>
         </div>
