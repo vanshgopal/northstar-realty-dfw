@@ -116,7 +116,7 @@ export default function Home() {
           </form>
         </div>
       </section>
-      <footer className="footer"><div className="wrap footer-inner"><a className="brand footer-brand" href="#"><span className="brand-mark">N</span><span>NORTHSTAR <small>REALTY DFW</small></span></a><p>© {new Date().getFullYear()} Northstar Realty DFW · Demonstration website</p><a href="#contact">Get in touch ↑</a></div></footer>
+      <footer className="footer"><div className="wrap footer-inner"><a className="brand footer-brand" href="#"><span className="brand-mark">N</span><span>NORTHSTAR <small>REALTY DFW</small></span></a><p>© {new Date().getFullYear()} Northstar Realty DFW · Demonstration website</p><div className="footer-links"><a href="/privacy">Privacy notice</a><a href="#contact">Get in touch ↑</a></div></div></footer>
     </main>
   );
 }
