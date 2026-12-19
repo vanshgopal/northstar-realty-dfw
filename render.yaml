@@ -5,7 +5,7 @@ services:
     name: nexora-n8n-automation
     runtime: image
     image:
-      url: docker.n8n.io/n8nio/n8n:3.7.4
+      url: docker.io/n8nio/n8n:3.7.4
     region: oregon
     plan: 1c-2g
     autoDeployTrigger: off
