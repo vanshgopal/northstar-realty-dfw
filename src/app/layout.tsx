@@ -2,20 +2,20 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://northstar-realty-dfw-9c2y.vercel.app"),
+  metadataBase: new URL("https://nexora-ai-agency-teal.vercel.app"),
   title: {
-    default: "Northstar Realty DFW | Find Your Place in North Texas",
-    template: "%s | Northstar Realty DFW"
+    default: "Nexora AI | AI Automation, Agents & Digital Systems",
+    template: "%s | Nexora AI"
   },
-  description: "Explore illustrative home styles across Dallas–Fort Worth and connect with the Northstar Realty DFW demonstration team.",
+  description: "Nexora AI designs and builds practical AI automation, AI agents, websites, applications, and connected business systems.",
   openGraph: {
-    title: "Northstar Realty DFW | Find Your Place in North Texas",
-    description: "A demonstration real-estate website and AI-powered enquiry experience for the Dallas–Fort Worth area.",
-    url: "https://northstar-realty-dfw-9c2y.vercel.app",
-    siteName: "Northstar Realty DFW",
+    title: "Nexora AI | Build Smarter. Automate Better. Grow Faster.",
+    description: "Practical AI automation, intelligent assistants, websites, and digital systems for modern businesses.",
+    url: "https://nexora-ai-agency-teal.vercel.app",
+    siteName: "Nexora AI",
     type: "website"
   },
-  robots: { index: false, follow: false }
+  robots: { index: true, follow: true }
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
