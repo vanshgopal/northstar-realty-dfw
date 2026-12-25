@@ -6,3 +6,51 @@
 @media(max-width:390px){.hero h1{font-size:45px}.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.hero-visual{margin-left:-8px;margin-right:-8px}.node{min-width:82px}.steps{grid-template-columns:1fr}}
 
 .policy-page{min-height:100vh;background:radial-gradient(ellipse at 75% 0%,#123a37 0%,#071a1b 55%);padding:70px 24px 100px}.policy-wrap{width:min(760px,100%);margin:0 auto}.policy-back{display:inline-block;color:var(--teal);font-size:11px;margin-bottom:55px}.policy-wrap h1{font:700 clamp(42px,7vw,64px)/1.1 Manrope,sans-serif;letter-spacing:-2px;margin:0 0 20px;color:var(--white)}.policy-wrap h2{font:600 19px Manrope,sans-serif;color:#e8f3ee;margin:38px 0 10px}.policy-wrap p{color:#a9bfba;font-size:13px;line-height:1.95}.policy-wrap .policy-lead{font-size:16px;color:#c4d8d1;max-width:680px}.policy-wrap .policy-updated{margin-top:45px;padding-top:18px;border-top:1px solid var(--line);font-size:10px;color:#78928a}
+
+
+/* Nexora motion system: lightweight CSS 3D, no extra runtime or dependencies */
+.hero{isolation:isolate}
+.hero:before{content:"";position:absolute;width:620px;height:620px;right:-140px;top:15px;border-radius:50%;background:radial-gradient(circle,rgba(47,210,174,.13),rgba(47,210,174,.035) 38%,transparent 70%);filter:blur(8px);pointer-events:none;animation:ambient-breathe 8s ease-in-out infinite alternate}
+.hero-visual{perspective:1100px;transform-style:preserve-3d}
+.hero-visual:before,.hero-visual:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero-visual:before{width:330px;height:330px;background:radial-gradient(circle,rgba(77,231,194,.11),rgba(77,231,194,.025) 48%,transparent 70%);filter:blur(5px);animation:ambient-breathe 6s ease-in-out infinite alternate-reverse}
+.hero-visual:after{width:78%;height:24px;bottom:25px;background:radial-gradient(ellipse,rgba(67,229,190,.18),transparent 70%);filter:blur(12px)}
+.orbit{transform-style:preserve-3d;backface-visibility:visible;box-shadow:0 0 30px rgba(76,220,186,.035),inset 0 0 22px rgba(76,220,186,.025)}
+.orbit-one{animation:orbit-tilt-one 18s linear infinite}
+.orbit-two{animation:orbit-tilt-two 22s linear infinite}
+.visual-core{position:relative;transform-style:preserve-3d;animation:core-hover 5.5s ease-in-out infinite;box-shadow:0 22px 65px rgba(0,0,0,.3),0 0 55px rgba(79,217,178,.16),inset 0 0 25px rgba(115,224,192,.17)}
+.visual-core:before{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px solid rgba(115,224,192,.24);box-shadow:0 0 24px rgba(115,224,192,.08);transform:translateZ(-18px)}
+.visual-core:after{content:"";position:absolute;inset:12px;border-radius:50%;border-top:1px solid rgba(218,255,241,.65);border-left:1px solid transparent;border-right:1px solid rgba(115,224,192,.3);border-bottom:1px solid transparent;animation:core-spin 9s linear infinite}
+.core-symbol{text-shadow:0 0 24px rgba(115,224,192,.55)}
+.node{border-radius:5px;backdrop-filter:blur(12px);transform-style:preserve-3d;box-shadow:0 18px 40px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.06);transition:border-color .3s,box-shadow .3s}
+.node b{filter:drop-shadow(0 0 8px rgba(115,224,192,.5))}
+.node-top{animation:float-top 5.2s ease-in-out infinite}
+.node-right{animation:float-right 6s ease-in-out infinite}
+.node-bottom{animation:float-bottom 5.7s ease-in-out infinite}
+.node-left{animation:float-left 6.4s ease-in-out infinite}
+.service-grid{perspective:1000px}
+.service-card{position:relative;overflow:hidden;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.75,.25,1),background .3s,border-color .3s}
+.service-card:before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 15%,rgba(115,224,192,.08) 45%,transparent 70%);transform:translateX(-130%);transition:transform .7s ease;pointer-events:none}
+.service-card:hover{transform:translateY(-7px) rotateX(2deg) rotateY(-2deg);background:linear-gradient(145deg,#123330,#0d2526);box-shadow:0 22px 45px rgba(0,0,0,.18),inset 0 1px rgba(115,224,192,.16)}
+.service-card:hover:before{transform:translateX(130%)}
+.service-card:hover .service-arrow{transform:translate(3px,-3px)}
+.service-arrow{display:inline-block;transition:transform .25s}
+.capability-item{transition:padding .25s,background .25s}
+.capability-item:hover{padding-left:10px;background:linear-gradient(90deg,rgba(115,224,192,.07),transparent)}
+.capability-item b{transition:transform .25s}
+.capability-item:hover b{transform:translate(3px,-3px)}
+.button.primary,.submit-button{box-shadow:0 8px 28px rgba(66,208,171,.13)}
+.button.primary:hover{box-shadow:0 12px 34px rgba(66,208,171,.25)}
+.lead-form{border:1px solid rgba(255,255,255,.75);border-radius:3px;transition:transform .35s,box-shadow .35s}
+.lead-form:focus-within{box-shadow:0 25px 70px rgba(15,57,43,.16);transform:translateY(-3px)}
+@keyframes orbit-tilt-one{0%{transform:rotateX(66deg) rotateZ(0deg)}100%{transform:rotateX(66deg) rotateZ(360deg)}}
+@keyframes orbit-tilt-two{0%{transform:rotateY(67deg) rotateZ(0deg)}100%{transform:rotateY(67deg) rotateZ(-360deg)}}
+@keyframes core-hover{0%,100%{transform:translateY(0) translateZ(24px)}50%{transform:translateY(-10px) translateZ(42px)}}
+@keyframes core-spin{to{transform:rotate(360deg)}}
+@keyframes float-top{0%,100%{transform:translate3d(0,0,34px)}50%{transform:translate3d(0,-10px,55px)}}
+@keyframes float-right{0%,100%{transform:translate3d(0,0,25px)}50%{transform:translate3d(8px,-7px,48px)}}
+@keyframes float-bottom{0%,100%{transform:translate3d(0,0,32px)}50%{transform:translate3d(0,9px,50px)}}
+@keyframes float-left{0%,100%{transform:translate3d(0,0,20px)}50%{transform:translate3d(-8px,-7px,44px)}}
+@keyframes ambient-breathe{from{opacity:.55;transform:scale(.94)}to{opacity:1;transform:scale(1.08)}}
+@media(max-width:680px){.hero:before{width:420px;height:420px;right:-190px;top:320px}.hero-visual{perspective:800px}.orbit-one{animation-duration:24s}.orbit-two{animation-duration:28s}.service-card:hover{transform:translateY(-3px)}.lead-form:focus-within{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
