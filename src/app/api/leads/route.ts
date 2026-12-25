@@ -43,7 +43,7 @@ export async function POST(request: Request) {
           "x-nexora-secret": secret
         },
         body: JSON.stringify({
-          source: "northstar-realty-dfw-demo",
+          source: "nexora-ai-website",
           name,
           email,
           phone,
