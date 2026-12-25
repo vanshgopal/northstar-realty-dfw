@@ -1,20 +1,20 @@
-# Nexora AI — US real-estate outreach playbook
+# Nexora AI — outreach playbook
 
-Internal draft for prospecting independent brokerages and real-estate teams in Dallas–Fort Worth and other US markets.
+Internal operating draft for Nexora AI's initial US market, starting with independent real-estate teams in Dallas–Fort Worth.
 
-## What we offer
-Nexora AI builds business websites and enquiry-management automations. For real-estate teams, the initial offer is a website lead-capture flow that validates enquiries, summarizes them with AI, labels priority for human review, stores the record in an agreed CRM or spreadsheet, and notifies the team.
+## What Nexora AI offers
+Nexora AI builds practical AI automation, AI agents and assistants, websites and applications, growth workflows, and connected business systems.
 
-AI supports the team's workflow. It does not negotiate, provide licensed real-estate advice, or close property transactions.
+The initial real-estate offer is an AI Lead Conversion System: a website enquiry flow that validates incoming leads, prepares an AI summary for human review, records the enquiry in an agreed spreadsheet or CRM, and notifies the team. AI supports the workflow; it does not negotiate, provide licensed real-estate advice, or close transactions.
 
-## Demo
-Northstar Realty DFW: https://northstar-realty-dfw-9c2y.vercel.app/
+## Website demonstration
+Website: https://northstar-realty-dfw-9c2y.vercel.app/
 
-Northstar is a fictional demonstration brand. Its homes and prices are illustrative, not real listings or a customer case study. Say so clearly when sharing the demo.
+This is the Nexora AI agency website running on the existing Vercel project. It is a service demonstration, not a customer case study. Do not claim customer results, testimonials, partnerships, or deployments that have not been verified.
 
 ## Prospect qualification
 Prioritize businesses that:
-- Have an independent brokerage or small team website.
+- Have an independent brokerage or small real-estate team website.
 - Have a visible enquiry/contact form.
 - Have slow or inconsistent lead response processes that they themselves identify.
 - Have a clear owner, broker, or operations contact.
@@ -32,11 +32,7 @@ I came across [Brokerage Name] while looking at real-estate teams in [City]. I r
 
 For real-estate teams, we can connect a website enquiry form to a workflow that validates the enquiry, prepares an AI summary for the team, records it in an agreed system, and sends a notification so the team can decide what to do next.
 
-I built a fictional North Texas demo to show the concept: https://northstar-realty-dfw-9c2y.vercel.app/
-
-The properties on that page are examples only, not active listings or a real brokerage.
-
-Would a short walkthrough be useful? If this isn't relevant, reply "no" and I won't follow up.
+Would a short walkthrough of the workflow be useful? If this isn't relevant, reply "no" and I won't follow up.
 
 Regards,
 [Your Name]
@@ -58,11 +54,13 @@ If a recipient opts out, suppress them from all future marketing messages.
 - Follow CAN-SPAM and any other applicable federal/state rules. This document is an operational checklist, not legal advice.
 - Do not send bulk messages from a personal Gmail account or automate high-volume cold outreach.
 - Do not claim customer results, testimonials, partnerships, active listings, or AI capabilities that have not been verified.
-- Do not include real prospect or customer data in the demo.
+- Do not include real prospect or customer data in a demo.
 - Use only contact information collected from legitimate business sources and respect website terms and privacy requirements.
 
-## Current launch blockers
-- Permanent n8n hosting is awaiting Render billing setup and approval of the estimated recurring cost.
-- Website-to-n8n submission has not yet been verified end-to-end.
-- Appointment scheduling needs an approved Calendly or Google Calendar account and client-owned availability.
+## Launch status
+- Nexora AI website is deployed on the existing Northstar Vercel project.
+- The existing Northstar n8n webhook URL and secret remain configured on that project; the workflow has not been rebuilt.
+- End-to-end submission, Google Sheets row creation, and Gmail notification still require a successful live test.
+- Permanent n8n hosting and paid service costs must be approved before committing to recurring spend.
+- Appointment scheduling requires an approved client-owned calendar and availability.
 - No prospect emails have been sent.
